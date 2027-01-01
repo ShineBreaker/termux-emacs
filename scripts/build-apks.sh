@@ -36,7 +36,7 @@ TARGETS=(
   'termux-widget|\.apk$||tag'
   'termux-gui|\.apk$||tag'
   # sharedUid 变体已声明 sharedUserId="com.termux"，正是要重签的那个
-  'termux-x11|universal-sharedUid.*\.apk$||digest'
+  'termux-x11|sharedUid.*\.apk$||digest'
 )
 
 PUBLISH=0
